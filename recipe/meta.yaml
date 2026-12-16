@@ -3,7 +3,7 @@
 
 package:
   name: r-xlconnect
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 51250eb006b2ebdc24ac2330bd31aaa8b97b9ed579818f3d1813af7e70dae04b
 
 build:
-  number: 0
+  number: 1
   noarch: generic
   rpaths:
     - lib/R/lib/
